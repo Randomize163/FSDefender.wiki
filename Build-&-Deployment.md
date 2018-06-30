@@ -1,7 +1,7 @@
 # Building instructions:
-1) Download\Clone project
+1) Download/Clone project
 2) Open FSDefender.sln solution in Visual Studio 2017
-3) Build it
+3) Build Debug x64 or Release x64
 
 Copy files to your testing setup: fsd.sys, fsd.inf, fsd.cer, FSDManager.exe
 
