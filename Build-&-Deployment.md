@@ -1,7 +1,9 @@
 # Building instructions:
 1) Download\Clone project
 2) Open FSDefender.sln solution in Visual Studio 2017
-3) Build it :)
+3) Build it
+
+Copy files to your testing setup: fsd.sys, fsd.inf, fsd.cer, FSDManager.exe
 
 # Deployment:
 (We used Hyper-V Manager and Windows 10 VM)
